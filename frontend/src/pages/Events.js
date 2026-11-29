@@ -1,4 +1,6 @@
 import { Await, useLoaderData } from "react-router-dom";
+import { API_URL } from "../util/api";
+
 
 import EventsList from "../components/EventsList";
 import { Suspense } from "react";
@@ -18,7 +20,7 @@ function EventsPage() {
 export default EventsPage;
 
 export async function loadEvents() {
-  const response = await fetch("http://localhost:8080/events");
+  const response = await fetch(API_URL + "/events");
 
   if (!response.ok) {
     throw new Response(JSON.stringify({ message: "could not fetch events" }), {
