@@ -35,7 +35,7 @@ function EventForm({ method, event }) {
           type="text"
           name="title"
           required
-          defaultValue={event ? event.title : " "}
+          defaultValue={event ? event.title : ""}
         />
       </p>
       <p>
@@ -45,7 +45,7 @@ function EventForm({ method, event }) {
           type="url"
           name="image"
           required
-          defaultValue={event ? event.image : " "}
+          defaultValue={event ? event.image : ""}
         />
       </p>
       <p>
@@ -55,7 +55,7 @@ function EventForm({ method, event }) {
           type="date"
           name="date"
           required
-          defaultValue={event ? event.date : " "}
+          defaultValue={event ? event.date : ""}
         />
       </p>
       <p>
@@ -65,7 +65,7 @@ function EventForm({ method, event }) {
           name="description"
           rows="5"
           required
-          defaultValue={event ? event.description : " "}
+          defaultValue={event ? event.description : ""}
         />
       </p>
       <div className={classes.actions}>
@@ -105,7 +105,7 @@ export async function action({ request, params }) {
     body: JSON.stringify(eventData),
   });
   if (response.status === 422) {
-    return response;
+    return response.json();
   }
 
   if (!response.ok) {
