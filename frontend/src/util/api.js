@@ -1,1 +1,1 @@
-export const API_URL = "https://event-announcement-app.onrender.com";
+export const API_URL = "https://event-announcement-api.arian-akbarian83.workers.dev";

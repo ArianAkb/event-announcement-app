@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "event-announcement-api",
+  "main": "src/index.js",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "event-announcement-db",
+      "database_id": "e18e1397-9536-4acb-b54b-ccc04c9446df"
+    }
+  ]
+}
